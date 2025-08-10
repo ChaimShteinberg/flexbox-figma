@@ -1,0 +1,49 @@
+body {
+  background: #f5f7ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+header {
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2vw;
+}
+header p {
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 15px;
+}
+header section {
+  display: flex;
+}
+img{
+    margin: 0.5vw;
+}
+#Combined-Shape {
+  width: 17.099990844726562px;
+  height: 10.700004577636719px;
+}
+#wifi {
+  width: 15.399999618530273px;
+  height: 11.057209968566895px;
+}
+#Battery {
+  width: 24.5px;
+  height: 11.5px;
+}
+main h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 24px;
+  text-align: center;
+}
+aside {
+  background: black;
+  border-radius: 5px;
+  height: 5px;
+  margin: 2vh 30vw;
+}
