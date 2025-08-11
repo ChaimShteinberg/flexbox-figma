@@ -1,0 +1,99 @@
+body {
+  background: #2c14dd;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+header {
+  color: white;
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2vw;
+}
+header p {
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 15px;
+}
+header section {
+  display: flex;
+}
+header img {
+  filter: invert(1);
+  margin: 0.5vw;
+}
+#Combined-Shape {
+  width: 17.099990844726562px;
+  height: 10.700004577636719px;
+}
+#wifi {
+  width: 15.399999618530273px;
+  height: 11.057209968566895px;
+}
+#Battery {
+  width: 24.5px;
+  height: 11.5px;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1;
+}
+main section {
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  margin: 2vw;
+}
+#header {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: left;
+  /* height: 500px; */
+}
+#header h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 24px;
+}
+#header h2 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 12px;
+}
+main section button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff30;
+  border: none;
+  border-radius: 24px;
+  /* padding: 8px 16px; */
+  width: 61px;
+  height: 33px;
+  padding: 8px, 16px;
+}
+button h1 {
+  color: white;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+}
+#sections section {
+  background: #ffffff30;
+  height: 124px;
+  border-radius: 16px;
+  margin: 6vw;
+}
+aside {
+  background: black;
+  border-radius: 5px;
+  height: 5px;
+  margin: 2vh 30vw;
+}
