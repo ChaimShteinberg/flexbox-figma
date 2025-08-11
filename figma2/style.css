@@ -1,0 +1,86 @@
+body {
+  background: #f5f7ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+header {
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2vw;
+}
+header p {
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 15px;
+}
+header section {
+  display: flex;
+}
+header img {
+  margin: 0.5vw;
+}
+#Combined-Shape {
+  width: 17.099990844726562px;
+  height: 10.700004577636719px;
+}
+#wifi {
+  width: 15.399999618530273px;
+  height: 11.057209968566895px;
+}
+#Battery {
+  width: 24.5px;
+  height: 11.5px;
+}
+aside {
+  background: black;
+  border-radius: 5px;
+  height: 5px;
+  margin: 2vh 30vw;
+}
+main {
+  font-family: Inter;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+main section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+flex: 1;
+}
+main img {
+  width: 106px;
+  height: 220.41265869140625px;
+}
+section h1 {
+  font-weight: 700;
+  font-size: 24px;
+}
+section h2 {
+  font-weight: 500;
+  font-size: 14px;
+}
+button {
+  background: #2c14dd;
+  width: 335px;
+  height: 62px;
+  gap: 10px;
+  border-radius: 100px;
+  padding: 8px;
+  margin: 4vh;
+}
+button p {
+  color: #fcfcfc;
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+}
